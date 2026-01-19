@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.700,=F:\2050\POS\Others\AndroidPermissionsDemo\API\API.Android.Permissions.Interfaces.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.144,F:\2050\POS\Others\AndroidPermissionsDemo\Main.View.fmx=F:\2050\Unit1.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.144,F:\2050\POS\Others\AndroidPermissionsDemo\Main.View.pas=F:\2050\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.257,=F:\2050\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.902,=F:\2050\POS\Others\AndroidPermissionsDemo\API\API.Android.Permissions.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.712,F:\2050\POS\Others\AndroidPermissionsDemo\AndroidPermissionsDemo.dproj=F:\2050\Project1.dproj</Transaction>
+  </Transactions>
+	<ActiveMobileDevice>
+		<NoProfile Android64="" Android=""/>
+	</ActiveMobileDevice>
+</BorlandProject>
